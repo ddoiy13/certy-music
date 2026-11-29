@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Last updated: 2026-11-27
+Last updated: 2026-11-29
 
 Certy Music is an independent, unofficial Windows desktop app that wraps YouTube Music. This policy explains what data the app handles and where it goes.
 
@@ -9,7 +9,7 @@ Certy Music is an independent, unofficial Windows desktop app that wraps YouTube
 - The app itself has no analytics, telemetry, or crash reporting, and the developer runs no server that receives your data.
 - Your Google login session is handled by YouTube Music and Google, and is stored only on your PC.
 - Some features send limited information to third parties (Discord, GitHub, and the bundled Better Lyrics extension's lyrics services). Details are below.
-- If you choose to send a bug report through the Google Form, the developer receives what you submit.
+- If you choose to send a bug report, feature request, or other inquiry through the Google Form, the developer receives what you submit.
 
 ## Data stored on your PC
 
@@ -46,13 +46,15 @@ Discord then shows this on your Discord profile, which other people may see depe
 
 The app checks GitHub Releases for new versions (shortly after start and every 6 hours) and downloads installers from there. GitHub receives the usual connection information, such as your IP address and the app version, under [GitHub's Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
-### Bug reports (Google Forms)
+### Feedback and inquiries (Google Forms)
 
-The app's settings tab has a link to a [bug report form](https://forms.gle/MU6j6R96dxfBBwrZA) hosted on Google Forms. Clicking it opens the form in your default browser. The app does not fill in or attach anything.
+The app's settings tab has a link to a [feedback form](https://forms.gle/MU6j6R96dxfBBwrZA) hosted on Google Forms, used for bug reports, feature requests, and other inquiries. Clicking it opens the form in your default browser. The app does not fill in or attach anything.
 
-The form does not collect your email address and does not require you to sign in. You can optionally include a link to a screenshot or video. The developer can open that link and see whatever it shows, so check it for personal information first. The linked file is hosted by the service you chose, under that service's own privacy practices.
+The form does not require you to sign in and does not collect your email address automatically. Only the "other inquiry" section asks for it: you can type an email address there if you want a reply. It is optional, but without it the developer cannot reply to you. The address is used only to reply to your inquiry. The developer deletes it, including the form response and any reply emails in the developer's mailbox, within 30 days after the inquiry is resolved.
 
-Nothing is reported unless you submit the form. If you do, your answers, including any link, are sent to Google and the developer can read them. They are used to investigate and fix problems. Do not include passwords or other sensitive information. Google's handling is covered by [Google's Privacy Policy](https://policies.google.com/privacy).
+In bug reports and feature requests, you can optionally include links, for example to a screenshot or video. The developer can open that link and see whatever it shows, so check it for personal information first. The linked file is hosted by the service you chose, under that service's own privacy practices.
+
+Nothing is sent unless you submit the form. If you do, your answers, including any link or email address, are sent to Google and the developer can read them. They are used to investigate and fix problems, consider feature requests, and handle inquiries. Do not include passwords or other sensitive information. Google's handling is covered by [Google's Privacy Policy](https://policies.google.com/privacy).
 
 ### Better Lyrics extension (third-party services)
 
@@ -67,7 +69,7 @@ These requests include information about the track you are playing so that match
 
 ## What the developer collects
 
-The app sends no data to the developer by itself. The developer receives only what you choose to send, such as a bug report form response (see "Bug reports" above) or a GitHub issue. The developer can also see the aggregate download statistics that GitHub shows for releases.
+The app sends no data to the developer by itself. The developer receives only what you choose to send, such as a feedback form response (see "Feedback and inquiries" above) or a GitHub issue. The developer can also see the aggregate download statistics that GitHub shows for releases.
 
 ## Children
 
