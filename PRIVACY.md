@@ -62,7 +62,7 @@ Nothing is sent unless you submit the form. If you do, your answers, including a
 The app bundles the [Better Lyrics](https://github.com/better-lyrics/better-lyrics) extension to show synced lyrics. The extension contacts third-party services, which include:
 
 - Better Lyrics services (`betterlyrics.org`, including its Unison lyrics service and mirrors)
-- `lyrics.api.dacubeking.com`
+- `lyrics.api.dacubeking.com`, which may also contact Cloudflare for a bot check
 - Google Translate (`translate.googleapis.com`), when you turn on translation or romanization
 - Google Fonts and Fontshare, to load fonts
 - GitHub and `themes.betterlyrics.org`, when you use themes
