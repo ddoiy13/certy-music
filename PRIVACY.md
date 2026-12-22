@@ -13,7 +13,7 @@ Certy Music is an independent, unofficial Windows desktop app that wraps YouTube
 
 ## Data stored on your PC
 
-The following data stays on your PC in the app's data folder (`%APPDATA%`) and is not sent to the developer.
+The following data is stored on your PC in the app's data folder (`%APPDATA%`) and is not sent to the developer. Some of it, such as identifiers and tokens, is sent to the services described below.
 
 - **Login session (cookies).** Created when you sign in to Google/YouTube Music. In packaged builds the cookie store is encrypted with Windows DPAPI, which protects it from other Windows accounts and from copying the files to another PC, but not from software running under your own Windows account. See "Security Warning" in the [README](README.md).
 - **App settings.** Shortcut keys, window size and position, language, update channel, auto-update, Discord on/off, whether Discord activity is hidden while paused, and what the close button does.
