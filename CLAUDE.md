@@ -35,6 +35,8 @@ A Windows Electron app wrapping `music.youtube.com`. It includes global shortcut
 ## Git
 
 - Write commit messages, PR titles, and PR descriptions in English.
+- Name branches `<type>/<short-description>` with `feat`, `fix`, `chore`, or `docs` (e.g. `feat/tray`, `fix/smtc-media-keys`). Do not use auto-generated names such as `claude/...`.
+- This repository is public. Never put the owner's real name in branch names, commits, PRs, or issues, including "Requested by" lines. Use the GitHub username if attribution is needed.
 
 ## Structure
 
